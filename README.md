@@ -31,85 +31,6 @@ Saya suka membangun sistem dari ujung ke ujung: dari skema database dan API, sam
 
 ---
 
-### 🚀 Proyek Unggulan
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🗳️ [Civika](https://github.com/faditya-start/civika)
-Platform partisipasi warga berbasis gagasan *Demoreto* (demokrasi + meritokrasi): suara dihitung dari warga yang lulus ujian atas isunya.
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-#### 📑 [IzinBeres](https://github.com/faditya-start/IzinBeres)
-Paket izin digital UMKM: menyiapkan berkas, mengalirkannya antar RT, kelurahan, dan dinas, lengkap dengan log audit berantai hash.
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🧾 [NIRMALA](https://github.com/faditya-start/nirmala)
-Pendukung reviu RKA untuk APIP: memprioritaskan item anggaran berisiko dengan aturan dan skor yang bisa dijelaskan.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-#### 💼 [TemuKerja](https://github.com/faditya-start/TemuKerja)
-Mesin pencari lowongan kerja pemula. Membandingkan Boolean, TF-IDF + Cosine, dan BM25 yang ditulis sendiri pada 400 lowongan.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 📦 [LOKTA](https://github.com/faditya-start/Lokta)
-Prototipe *smart parcel locker* dengan kode QR: aplikasi mobile tiga peran, simulator loker web, dan backend Supabase.
-
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🧠 [Sentimen BiLSTM vs IndoBERT](https://github.com/faditya-start/final-project-dl)
-Klasifikasi sentimen teks Indonesia informal. Menguji dampak fine-tuning, normalisasi slang, dan class-weighted loss.
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>Proyek lainnya</b></summary>
-<br/>
-
-| Proyek | Ringkasan | Stack |
-|---|---|---|
-| [CashPulse](https://github.com/faditya-start/CashPulse) | Pencatat keuangan pribadi dengan grafik dan tema gelap | React Native, Expo |
-| [SIRKA](https://github.com/faditya-start/sirka) | REST API pemantauan asupan makanan dan berat badan | Node.js, Express, MongoDB |
-| [SmartFarm Tsukamoto](https://github.com/faditya-start/SmartFarm_Tsukamoto) | Durasi penyiraman tanaman dengan inferensi fuzzy Tsukamoto | Python, Streamlit |
-| [Campus Event](https://github.com/faditya-start/Campus_event) | Aplikasi Android untuk menemukan seminar, workshop, dan lomba | Kotlin |
-
-</details>
-
----
-
 ### 🛠️ Tech Stack
 
 <div align="center">
@@ -137,12 +58,12 @@ Klasifikasi sentimen teks Indonesia informal. Menguji dampak fine-tuning, normal
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=faditya-start&theme=tokyonight" />
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=faditya-start&theme=tokyonight" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=faditya-start&theme=tokyonight" />
 
-<img src="https://streak-stats.demolab.com?user=faditya-start&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=faditya-start&theme=tokyonight" />
+<img width="49%" src="https://streak-stats.demolab.com?user=faditya-start&theme=tokyonight&hide_border=true" />
 
 </div>
 
