@@ -17,20 +17,6 @@
 
 ---
 
-### 👋 Tentang Saya
-
-```yaml
-nama:    Daffa Aditya Putra Ellyas
-kampus:  S1 Informatika, UPN "Veteran" Jakarta
-fokus:   [web full-stack, backend, mobile, machine learning]
-suka:    mengubah masalah sehari-hari jadi produk yang bisa dipakai
-motto:   "Belajar, berinovasi, dan berkontribusi setiap hari."
-```
-
-Saya suka membangun sistem dari ujung ke ujung: dari skema database dan API, sampai layar yang dipakai orang. Banyak proyek saya lahir dari lomba, tugas kuliah, dan masalah publik: perizinan UMKM, reviu anggaran, pencarian kerja, sampai partisipasi warga.
-
----
-
 ### 🛠️ Tech Stack
 
 <div align="center">
